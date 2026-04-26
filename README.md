@@ -1,1 +1,1 @@
-# qwen-2.5-1.5b-echo_repeat-investigation
+This is my code and notes for my mechanistic investigation of qwen's echo circuits. I realised that different prompts such as 'echo the following word: [word]' and 'repeat the following word: [word]' would result in the model printing [word]. I started this after working through ARENA 1.2 and wanting to find a real world application of the techniques taught. See the writeups on LessWrong for more details (insert link later)
